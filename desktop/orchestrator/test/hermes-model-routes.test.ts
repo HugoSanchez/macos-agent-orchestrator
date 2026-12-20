@@ -104,7 +104,7 @@ describe('HermesManagedProfile: model_routes reconciliation', () => {
     for (const model of ANTHROPIC_CHAT_MODELS) {
       expect(routes?.[model]).toBeUndefined();
     }
-    expect(managedDefaultModel()).toBe('gpt-5.5');
+    expect(managedDefaultModel()).toBe('gpt-5.6-sol');
   });
 
   it('routes Claude models when the Anthropic key exists, and drops them on disconnect', () => {
@@ -142,6 +142,6 @@ describe('HermesManagedProfile: model_routes reconciliation', () => {
     const routes = managedRoutes();
     expect(routes?.['my-alias']).toEqual({ model: 'minimax/minimax-m1', provider: 'openrouter' });
     expect(routes?.['gpt-5.4']).toBeUndefined();
-    expect(managedDefaultModel()).toBe('gpt-5.5');
+    expect(managedDefaultModel()).toBe('gpt-5.6-sol');
   });
 });

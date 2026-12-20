@@ -127,7 +127,7 @@ describe('AnthropicAuthService', () => {
     const script = capturedScripts();
     expect(script).toContain('save_env_value("ANTHROPIC_API_KEY", "")');
     expect(script).toContain('_update_config_for_provider("openai-codex"');
-    expect(script).toContain('_m["default"] = "gpt-5.5"');
+    expect(script).toContain('_m["default"] = "gpt-5.6-sol"');
     expect(restart).toHaveBeenCalledTimes(1);
   });
 

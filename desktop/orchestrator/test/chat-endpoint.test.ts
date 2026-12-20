@@ -106,16 +106,16 @@ describe('Chat HTTP Endpoints', () => {
     const changed = await fetchJson(`/chat/sessions/${sessionId}/model`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-5.5' }),
+      body: JSON.stringify({ model: 'gpt-5.6-terra' }),
     });
     expect(changed.status).toBe(200);
-    expect(changed.body.session.model).toBe('gpt-5.5');
+    expect(changed.body.session.model).toBe('gpt-5.6-terra');
 
     const reopened = await fetchJson(`/chat/sessions/${sessionId}`);
-    expect(reopened.body.session.model).toBe('gpt-5.5');
+    expect(reopened.body.session.model).toBe('gpt-5.6-terra');
 
     const listed = await fetchJson('/chat/sessions');
-    expect(listed.body.sessions.find((session: { id: string }) => session.id === sessionId)?.model).toBe('gpt-5.5');
+    expect(listed.body.sessions.find((session: { id: string }) => session.id === sessionId)?.model).toBe('gpt-5.6-terra');
   });
 
   it('rejects unsupported and retired session models', async () => {

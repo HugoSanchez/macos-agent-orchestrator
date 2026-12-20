@@ -102,7 +102,7 @@ describe('chat navigation model', () => {
   it('hydrates and restores the model when switching sessions', () => {
     const selection = resolveShellSessionSelection({
       accountId: null,
-      sessions: [session('gpt-chat', 'gpt-5.5'), session('claude-chat', 'claude-opus-4-8')],
+      sessions: [session('gpt-chat', 'gpt-5.6-sol'), session('claude-chat', 'claude-opus-4-8')],
       selectedSessionId: 'claude-chat',
     }, 'gpt-chat');
 
