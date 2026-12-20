@@ -129,7 +129,7 @@ describe('custom model provider', () => {
     fixture.keychainValues.clear();
     await expect(service.getStatus()).resolves.toMatchObject({ connected: false });
 
-    await expect(service.connect('https://modal.example/v1', 'secret-token', 'gpt-5.5'))
+    await expect(service.connect('https://modal.example/v1', 'secret-token', 'gpt-5.6-sol'))
       .rejects.toMatchObject({ status: 400 });
   });
 

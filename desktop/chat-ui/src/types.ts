@@ -244,7 +244,6 @@ export const REASONING_EFFORT_LABELS: Record<ReasoningEffort, string> = {
 export const CODEX_ASTRA_MODEL = 'gpt-6-astra';
 
 export const CODEX_CHAT_MODELS = [
-  'gpt-5.5',
   'gpt-5.6-sol',
   'gpt-5.6-terra',
   'gpt-5.6-luna',
@@ -258,7 +257,6 @@ export const CHAT_MODEL_LABELS: Record<string, string> = {
   'gpt-5.6-sol': 'GPT-5.6 Sol',
   'gpt-5.6-terra': 'GPT-5.6 Terra',
   'gpt-5.6-luna': 'GPT-5.6 Luna',
-  'gpt-5.5': 'GPT-5.5',
   'gpt-6-astra': 'GPT-6 Astra',
   'claude-opus-4-8': 'Claude Opus 4.8',
   'claude-opus-5-5': 'Claude Opus 5.5',

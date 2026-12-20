@@ -82,6 +82,7 @@ if [ "${VERSO_RUN_PROFILE}" = "managed" ] \
     && [ ! -f "${PROFILE_MIGRATION_MARKER}" ] \
     && [ -d "${PRIMARY_HERMES_HOME}" ]; then
     echo "[conductor-run] restoring installed-app capabilities in Conductor profile"
+    mkdir -p "${CONDUCTOR_HERMES_HOME}"
     CONDUCTOR_HERMES_HOME="${CONDUCTOR_HERMES_HOME}" \
         PRIMARY_HERMES_HOME="${PRIMARY_HERMES_HOME}" node <<'NODE'
 const { existsSync, readFileSync, renameSync, writeFileSync } = require('node:fs');
