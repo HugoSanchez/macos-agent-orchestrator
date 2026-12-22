@@ -3,6 +3,15 @@
     <channel>
         <title>verso</title>
         <item>
+            <title>1.0.29</title>
+            <pubDate>Sun, 20 Dec 2026 13:02:53 +0100</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/HugoSanchez/macos-agent-orchestrator/releases/download/v1.0.29/verso-1.0.29.dmg" length="404138177" type="application/octet-stream" sparkle:edSignature="DuRKesCsjehzjw71bs/idKbv6qgnqxP1YbnMt3besVRd/X6Ufkkm/xcWby/HDEWi2JI8Z3HnXgyrD9vpNm9nAw=="/>
+        </item>
+        <item>
             <title>1.0.28</title>
             <pubDate>Wed, 09 Sep 2026 16:18:16 +0200</pubDate>
             <sparkle:version>29</sparkle:version>
